@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Times New Roman", Times, Georgia, serif;
+  --font-sans: "Times New Roman", Times, Georgia, serif;
+  --font-cursive: "Dancing Script", "Brush Script MT", cursive;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+
+  --color-nexus-void: #07080d;
+  --color-nexus-abyss: #0e1018;
+  --color-nexus-indigo: #161926;
+  --color-nexus-terracotta: #e07048;
+  --color-nexus-ice: #93c5fd;
+  --color-nexus-ivory: #f3efe6;
+}
+
+:root {
+  color-scheme: dark;
+  --nexus-void: #07080d;
+  --nexus-abyss: #0e1018;
+  --nexus-indigo: #161926;
+  --nexus-terracotta: #e07048;
+  --nexus-ice: #93c5fd;
+  --nexus-ivory: #f3efe6;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--nexus-void);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--nexus-void);
+  color: var(--nexus-ivory);
+  overflow-x: hidden;
+}
+
+.font-cursive {
+  font-family: var(--font-cursive);
+}
+
+/* Custom cosmic scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07080d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(224, 112, 72, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(224, 112, 72, 0.55);
+}
+
+/* Holographic scanline utility */
+.nexus-scanline {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(147, 197, 253, 0.025) 0px,
+    rgba(147, 197, 253, 0.025) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+/* Subtle cosmic grid backdrop */
+.nexus-grid {
+  background-size: 48px 48px;
+  background-image:
+    linear-gradient(to right, rgba(147, 197, 253, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(147, 197, 253, 0.04) 1px, transparent 1px);
+}
